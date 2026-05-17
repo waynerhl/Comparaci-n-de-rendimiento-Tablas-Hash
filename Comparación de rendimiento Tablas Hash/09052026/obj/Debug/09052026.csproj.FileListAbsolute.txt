@@ -1,0 +1,8 @@
+C:\Users\Usuario\Desktop\Programación III\05052026\09052026\09052026\bin\Debug\09052026.exe.config
+C:\Users\Usuario\Desktop\Programación III\05052026\09052026\09052026\bin\Debug\09052026.exe
+C:\Users\Usuario\Desktop\Programación III\05052026\09052026\09052026\bin\Debug\09052026.pdb
+C:\Users\Usuario\Desktop\Programación III\05052026\09052026\09052026\obj\Debug\09052026.csproj.AssemblyReference.cache
+C:\Users\Usuario\Desktop\Programación III\05052026\09052026\09052026\obj\Debug\09052026.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Desktop\Programación III\05052026\09052026\09052026\obj\Debug\09052026.exe
+C:\Users\Usuario\Desktop\Programación III\05052026\09052026\09052026\obj\Debug\09052026.pdb
+C:\Users\Usuario\Desktop\Programación III\05052026\09052026\09052026\obj\Debug\09052026.exe.config
